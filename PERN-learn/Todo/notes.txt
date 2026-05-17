@@ -1,0 +1,2 @@
+- need a databse shcema because we dont to to just put anything in the database
+- we use nodemon rather than node, because it updates...(idk)
